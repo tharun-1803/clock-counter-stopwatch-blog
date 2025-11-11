@@ -1,0 +1,22 @@
+.about-container{
+    margin-top: 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-image{
+    width: 250px;
+    height: 250px;
+}
+
+.about-heading{
+    font-family: "Roboto";
+    color: #3d3d3d;
+}
+
+.about-description{
+    font-family: "Roboto";
+    font-size: 20px;
+}

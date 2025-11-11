@@ -1,0 +1,17 @@
+.notfound-container{
+    margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.notfound-image{
+    width: 250px;
+    height: 250px;
+}
+
+.notfound-heading{
+    font-family: "Roboto";
+    color: #3d3d3d;
+}

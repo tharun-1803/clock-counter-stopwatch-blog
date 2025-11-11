@@ -1,0 +1,43 @@
+.counter-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #011526;
+    height: 100vh;
+    padding-top: 20px;
+}
+
+.counter-heading{
+    font-family: "Roboto";
+    font-weight: bold;
+    font-size: 60px;
+    color: white;
+    margin-bottom: 0px;
+}
+
+.counter-value{
+    font-family: "Roboto";
+    font-weight: 600;
+    font-size: 50px;
+    color: #a7e009;
+}
+
+.buttons-container{
+    display: flex;
+    flex-direction: row;
+}
+
+.counter-button{
+    font-family: "Roboto";
+    font-size: 18px;
+    background-color: #09b8ed;
+    color: white;
+    height: 40px;
+    width: 100px;
+    padding: 8px;
+    margin: 10px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}

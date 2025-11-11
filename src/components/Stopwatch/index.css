@@ -1,0 +1,95 @@
+.stopwatch-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #011526;
+    height: 100vh;
+    padding-top: 20px;
+}
+
+.stopwatch-heading{
+    font-family: "Roboto";
+    font-weight: bold;
+    color:white;
+}
+
+.main-stopwatch-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 30px;
+}
+
+.timer-container{
+    display: flex;
+    flex-direction: row;
+}
+
+.stopwatch-logo{
+    height: 35px;
+    width: 35px;
+    padding-top: 7px;
+}
+
+.timer-heading{
+    font-family: "Roboto";
+    font-weight: 700;
+    color: #333333;
+}
+
+.timer{
+    font-family: "Roboto";
+    font-weight: bold;
+    font-size: 40px;
+    margin-top: 10px;
+}
+
+.stopwatch-buttons-container{
+    display: flex;
+    flex-direction: row;
+    gap:15px;
+}
+
+.start-button{
+    font-family: "Roboto";
+    background-color: #1db05f;
+    color: white;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 7px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+.stop-button{
+    font-family: "Roboto";
+    background-color: #ef0d36;
+    color: white;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 7px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
+
+.reset-button{
+    font-family: "Roboto";
+    background-color: #eaa800;
+    color: white;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 7px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+}
